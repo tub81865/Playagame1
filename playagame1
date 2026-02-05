@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Playa Game 1</title>
+</head>
+<body>
+
+  <h1>Playa Game 1</h1>
+
+  <script>
+    // 1. Eagles wins (number, not string)
+    let eaglesWins = 11;
+    console.log("The Eagles won this many games:", eaglesWins);
+
+    // 2. Log PI
+    console.log("Value of PI:", Math.PI);
+
+    // Alert (said no one ever)
+    let randomNumber = Math.floor(Math.random() * 10) + 1;
+    alert("Your random number is: " + randomNumber);
+  </script>
+
+</body>
+</html>
